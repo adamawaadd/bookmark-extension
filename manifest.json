@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "bookmark-extension",
+  "version": "1.0",
+
+  "description": "A bookmark manager with folder organization and custom images.",
+
+  "icons": {
+    "48": "icons/border-48.png"
+  },
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "bookmark-extension22@browser.dev",
+      "data_collection_permissions": {
+        "optional": ["bookmarksInfo"]
+      }
+    }
+  },
+
+  "action": {
+    "default_icon": "icons/border-48.png",
+    "default_title": "Bookmark Manager",
+    "default_popup": "window.html"
+  },
+
+  "content_scripts": [
+    {
+      "js": ["bookmark-manager.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
