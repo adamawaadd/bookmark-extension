@@ -21,12 +21,12 @@
   "action": {
     "default_icon": "icons/border-48.png",
     "default_title": "Bookmark Manager",
-    "default_popup": "html/popup.html"
-  },
+    "default_popup": "popup.html"
+   },
 
   "content_scripts": [
     {
-      "js": ["scripts/bookmark-manager.js"],
+      "js": ["bookmark-manager.js"],
       "matches": ["<all_urls>"]
     }
   ]

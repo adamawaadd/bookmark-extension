@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Bookmark Manager</title>
+</head>
+<body>
+    <div class="header">
+        <h1>Bookmark Manager</h1>
+    </div>
+    <div class="add-bookmark">
+        <button id="toggle-bookmark-button">Show Bookmark Editor</button>
+        <div class="bookmark-input hidden">
+            <ul>
+                <li>
+                    <label for="bookmark-title">Bookmark Title:</label>
+                    <input id="bookmark-title" type="text" placeholder="Enter bookmark title"></input>
+                </li>
+                <li>
+                    <label for="bookmark-url">Bookmark URL:</label>
+                    <input id="bookmark-url" type="text" placeholder="Enter bookmark URL"></input>
+                </li>
+                <li>
+                    <label for="bookmark-folder">Bookmark Folder:</label>
+                    <select name="bookmark-folder" id="bookmark-folder-select">
+                        <option value="">--Select a folder--</option>
+                        <option value="Favorites">Favorites</option>
+                        <option value="Bookmarks Bar">Bookmarks Bar</option>
+                        <option value="Create New Folder">Create New Folder</option>
+                    </select>
+                </li>
+            </ul>
+            <button id="add-bookmark-button">Add Bookmark</button>
+        </div>
+    </div>
+    <div class="bookmarks">
+        <ul id="bookmark-list"></ul>
+    </div>
+    
+    <hr>
+    <div>Hello!</div>
+    <div>This is a Chrome Extension!</div>
+    <div>And this is some boilerplate html.</div> 
+
+    <script src="bookmark-manager.js"></script>
+</body>
+<footer>
+    <p>Created By: Adam Awad</p>
+</footer>
+</html>
