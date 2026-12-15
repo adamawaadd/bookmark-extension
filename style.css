@@ -1,0 +1,17 @@
+.header {
+    color:cadetblue;
+    font-size: 12px;
+}
+
+.header2 {
+    font-size: 20px;
+}
+
+body {
+    min-width:475px;
+    text-align:center;
+}
+
+footer {
+    background-color:lightgrey;
+}
